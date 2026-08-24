@@ -1,0 +1,248 @@
+/* RESET E CONFIGURAÇÕES GLOBAIS (ESTILO MONOCROMÁTICO F1) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0b0b; /* Fundo preto carbono escuro */
+    color: #f1f1f1;            /* Texto branco gelo */
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Robot Condensed', sans-serif;
+}
+
+/* NAVEGAÇÃO / "NAVE" DA EQUIPE */
+.header-f1 {
+    background-color: #000000;
+    border-bottom: 2px solid #222;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img {
+    width: 120px;
+    border-radius: 3px;
+    filter: grayscale(100%) brightness(120%);
+}
+
+.team-brand {
+    font-weight: 900;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.menu-navegacao ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.menu-navegacao a {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.2s ease;
+}
+
+.menu-navegacao a:hover,
+.menu-navegacao a.ativo {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 3px;
+}
+
+/* SEÇÃO HERO (APRESENTAÇÃO) */
+.hero-section {
+    text-align: center;
+    padding: 70px 20px 40px 20px;
+    background: linear-gradient(180deg, #111111 0%, #0b0b0b 100%);
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    color: #888888;
+    font-size: 1.05rem;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+.seta-indicador {
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin-top: 25px;
+    opacity: 0.7;
+}
+
+.divisor-pista {
+    margin: 0 auto 40px auto;
+    width: 60%;
+}
+
+.divisor-pista hr {
+    border: 0;
+    height: 1px;
+    background-color: #262626;
+}
+
+/* GRADE DO CATÁLOGO DE MÁQUINAS */
+.grade-catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 30px;
+    max-width: 1300px;
+    margin: 0 auto 80px auto;
+    padding: 0 30px;
+}
+
+/* CARDS DOS CARROS (ESTILO PADDOCK / PITLANE) */
+.card-carro {
+    background-color: #141414; /* Preto fosco sutil */
+    border: 1px solid #262626;  /* Borda limpa e fina */
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card-carro:hover {
+    transform: translateY(-5px);
+    border-color: #ffffff; /* Foca o card com borda branca no hover */
+}
+
+.container-img img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 1px solid #262626;
+    filter: contrast(105%);
+}
+
+.card-conteudo {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+}
+
+.card-conteudo h3 {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.card-conteudo p {
+    font-size: 0.9rem;
+    color: #999999;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* ESPECIFICAÇÕES TÉCNICAS */
+.specs-tecnicas {
+    border-top: 1px solid #222222;
+    padding-top: 15px;
+    margin-bottom: 20px;
+}
+
+.preco {
+    color: #ffffff; /* Preço em branco puro */
+    font-size: 1.35rem;
+    font-weight: 900;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.potencia {
+    color: #777777; /* Potência em cinza industrial técnico */
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: block;
+}
+
+/* BOTÃO DE AÇÃO F1 (ESTILO RACING MINIMALISTA) */
+.container-botao {
+    text-align: center;
+}
+
+.botao-f1 {
+    display: block;
+    width: 100%;
+    padding: 14px 0;
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: #000000;
+    background-color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 3px;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: all 0.25s ease;
+}
+
+.botao-f1:hover {
+    color: #ffffff;
+    background-color: transparent;
+    border-color: #ffffff;
+}
+
+.botao-f1:active {
+    transform: scale(0.98);
+}
+
+/* RODAPÉ CORPORATIVO */
+footer {
+    background-color: #000000;
+    border-top: 2px solid #1f1f1f;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+.rodape-conteudo p {
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    color: #aaaaaa;
+    font-weight: 700;
+}
+
+.sub-footer {
+    font-size: 0.75rem !important;
+    color: #555555 !important;
+    margin-top: 8px;
+    letter-spacing: 1px !important;
+}

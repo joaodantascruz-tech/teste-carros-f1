@@ -1,0 +1,225 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  padding-bottom: 50px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #000000;
+  border-bottom: 1px solid #222222;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.logo span {
+  color: #888888;
+}
+
+.nav-links a {
+  color: #888888;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffffff;
+}
+
+/* Estrutura da Página */
+.container-pagina {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.titulo-secao {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.titulo-secao h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.titulo-secao p {
+  color: #888888;
+}
+
+/* Lista de Cards */
+.lista-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.card-carro {
+  background-color: #0d0d0d;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card-carro:hover {
+  transform: translateY(-4px);
+  border-color: #ffffff;
+}
+
+.card-conteudo {
+  padding: 28px;
+}
+
+.modelo-nome {
+  font-size: 22px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.descricao {
+  color: #888888;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.info-tecnica {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #141414;
+  border: 1px solid #222222;
+  padding: 14px 16px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.potencia {
+  font-size: 14px;
+  color: #cccccc;
+}
+
+.potencia strong {
+  color: #ffffff;
+}
+
+/* Formulário */
+.formulario-contato {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.campo-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo-grupo label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #888888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.campo-grupo input,
+.campo-grupo textarea {
+  width: 100%;
+  padding: 12px 14px;
+  background-color: #141414;
+  border: 1px solid #222222;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.campo-grupo input:focus,
+.campo-grupo textarea:focus {
+  border-color: #ffffff;
+}
+
+.campo-grupo textarea {
+  resize: vertical;
+}
+
+/* Botão Monocromático */
+.btn-comprar {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #ffffff;
+  padding: 14px 0;
+  border-radius: 6px;
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  text-transform: uppercase;
+}
+
+.btn-comprar:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Estilo do Mapa */
+.mapa-wrapper {
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #222222;
+  margin-top: 10px;
+}
+
+.mapa-wrapper iframe {
+  display: block;
+  filter: grayscale(100%) invert(90%) contrast(120%);
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links a {
+    margin: 0 10px;
+  }
+}
